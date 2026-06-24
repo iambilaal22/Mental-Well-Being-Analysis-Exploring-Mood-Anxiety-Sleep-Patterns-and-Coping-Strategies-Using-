@@ -1,0 +1,2 @@
+# Mental-Well-Being-Analysis-Exploring-Mood-Anxiety-Sleep-Patterns-and-Coping-Strategies-Using-
+This project analyzes approximately 9,500 psychological records using Excel and SQL to explore patterns in mood, anxiety, sleep quality, coping strategies, and mental health conditions. Through data cleaning, querying, and interpretation, the project uncovers key psychological trends and behavioral relationships within the dataset.
